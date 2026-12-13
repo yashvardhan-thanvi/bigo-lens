@@ -13,8 +13,8 @@ If you discover a security vulnerability in BigO Lens, please report it responsi
 ### How to Report
 
 1. **Do NOT** open a public issue
-2. Email details to the maintainer via [GitHub profile](https://github.com/YTTHEMIGHTY)
-3. Or use [GitHub Security Advisories](https://github.com/YTTHEMIGHTY/bigo-lens/security/advisories/new)
+2. Email details to the maintainer via [GitHub profile](https://github.com/yashvardhan-thanvi)
+3. Or use [GitHub Security Advisories](https://github.com/yashvardhan-thanvi/bigo-lens/security/advisories/new)
 
 ### What to Include
 
