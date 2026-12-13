@@ -12,7 +12,7 @@
 
 [![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/YTTHEMIGHTY.bigo-lens?label=VS%20Code%20Marketplace&logo=visualstudiocode&style=for-the-badge&color=0078d4)](https://marketplace.visualstudio.com/items?itemName=YTTHEMIGHTY.bigo-lens)
 [![Downloads](https://img.shields.io/visual-studio-marketplace/d/YTTHEMIGHTY.bigo-lens?style=for-the-badge&color=4CAF50)](https://marketplace.visualstudio.com/items?itemName=YTTHEMIGHTY.bigo-lens)
-[![GitHub Stars](https://img.shields.io/github/stars/YTTHEMIGHTY/bigo-lens?style=for-the-badge&logo=github&color=gold)](https://github.com/YTTHEMIGHTY/bigo-lens)
+[![GitHub Stars](https://img.shields.io/github/stars/yashvardhan-thanvi/bigo-lens?style=for-the-badge&logo=github&color=gold)](https://github.com/yashvardhan-thanvi/bigo-lens)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 </div>
@@ -376,7 +376,7 @@ See [CHANGELOG.md](CHANGELOG.md) for the full release history.
 
 <div align="center">
 
-**If BigO Lens helps your DSA prep, give it a ⭐ on [GitHub](https://github.com/YTTHEMIGHTY/bigo-lens)!**
+**If BigO Lens helps your DSA prep, give it a ⭐ on [GitHub](https://github.com/yashvardhan-thanvi/bigo-lens)!**
 
 Made with ❤️ for the competitive programming and interview prep community.
 

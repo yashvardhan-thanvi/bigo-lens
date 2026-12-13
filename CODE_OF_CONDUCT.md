@@ -9,6 +9,9 @@ identity and expression, level of experience, education, socio-economic status,
 nationality, personal appearance, race, religion, or sexual identity
 and orientation.
 
+We pledge to act and interact in ways that contribute to an open, welcoming,
+diverse, inclusive, and healthy community.
+
 ## Our Standards
 
 Examples of behavior that contributes to a positive environment:
@@ -43,7 +46,7 @@ an individual is officially representing the community in public spaces.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement at
-[GitHub Issues](https://github.com/YTTHEMIGHTY/bigo-lens/issues).
+[GitHub Issues](https://github.com/yashvardhan-thanvi/bigo-lens/issues).
 
 All complaints will be reviewed and investigated promptly and fairly.
 
